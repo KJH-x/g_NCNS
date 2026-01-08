@@ -1,0 +1,19 @@
+
+{
+  "name": "新中式霓虹合成",
+  "short_name": "霓虹合成",
+  "description": "Cyberpunk-infused physics synthesis game.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#06b6d4",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/8112/8112526.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
